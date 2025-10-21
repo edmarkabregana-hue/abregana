@@ -1,0 +1,101 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources 4 0 R /MediaBox [0 0 612 792] /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >>
+endobj
+5 0 obj
+<< /Length 1200 >>
+stream
+BT
+/F1 24 Tf
+50 750 Td
+(EDMARK ABREGANA) Tj
+0 -30 Td
+/F2 12 Tf
+(ICT Student & Future Web Developer) Tj
+0 -40 Td
+/F1 14 Tf
+(CONTACT INFORMATION) Tj
+0 -25 Td
+/F2 11 Tf
+(Email: abreganaedmark@gmail.com) Tj
+0 -20 Td
+(Location: Mabunga, Bansalan, Davao del Sur) Tj
+0 -20 Td
+(Age: 22 years old) Tj
+0 -40 Td
+/F1 14 Tf
+(EDUCATION) Tj
+0 -25 Td
+/F2 11 Tf
+(Mabuhay National High School) Tj
+0 -20 Td
+(Strand: Information and Communications Technology \(ICT\)) Tj
+0 -20 Td
+(Year: 2024 - Present) Tj
+0 -40 Td
+/F1 14 Tf
+(ABOUT ME) Tj
+0 -25 Td
+/F2 11 Tf
+(An enthusiastic ICT student with a strong interest in web) Tj
+0 -15 Td
+(development and design. Dedicated to learning and improving) Tj
+0 -15 Td
+(technical skills in front-end and back-end development.) Tj
+0 -40 Td
+/F1 14 Tf
+(SKILLS) Tj
+0 -25 Td
+/F2 11 Tf
+(HTML5 - 90%) Tj
+0 -20 Td
+(CSS3 - 85%) Tj
+0 -20 Td
+(JavaScript - 70%) Tj
+0 -20 Td
+(PHP - 75%) Tj
+0 -20 Td
+(MySQL - 72%) Tj
+0 -20 Td
+(Graphic Design - 80%) Tj
+0 -40 Td
+/F1 14 Tf
+(EXPERIENCE) Tj
+0 -25 Td
+/F2 11 Tf
+(ICT Student Projects \(2023 - Present\)) Tj
+0 -15 Td
+(- Created school projects involving HTML, CSS, JavaScript) Tj
+0 -15 Td
+(- Designed basic websites and database systems) Tj
+0 -25 Td
+(Personal Learning Experience) Tj
+0 -15 Td
+(- Self-taught coding, experimenting with layouts) Tj
+0 -15 Td
+(- Building small applications and web projects) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f
+0000000009 00000 n
+0000000058 00000 n
+0000000115 00000 n
+0000000214 00000 n
+0000000361 00000 n
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1613
+%%EOF

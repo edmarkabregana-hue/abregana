@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edmark Abregana - CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: white;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .cv-container {
+            max-width: 210mm;
+            margin: 0 auto;
+            background: white;
+            padding: 30px 40px;
+        }
+
+        .cv-header {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #2563eb;
+        }
+
+        .cv-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #2563eb;
+            flex-shrink: 0;
+        }
+
+        .cv-header-info {
+            flex: 1;
+        }
+
+        .cv-name {
+            font-size: 32px;
+            font-weight: bold;
+            color: #2563eb;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .cv-title {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .cv-contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-size: 14px;
+        }
+
+        .cv-contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .cv-section {
+            margin-bottom: 25px;
+        }
+
+        .cv-section-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #2563eb;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e5e7eb;
+            text-transform: uppercase;
+        }
+
+        .cv-about {
+            font-size: 14px;
+            line-height: 1.8;
+            color: #555;
+            text-align: justify;
+        }
+
+        .cv-education-item,
+        .cv-experience-item {
+            margin-bottom: 15px;
+        }
+
+        .cv-item-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .cv-item-subtitle {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .cv-item-details {
+            font-size: 13px;
+            color: #777;
+            margin-bottom: 3px;
+        }
+
+        .cv-skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+
+        .cv-skill-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 12px;
+            background: #f3f4f6;
+            border-radius: 5px;
+        }
+
+        .cv-skill-name {
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .cv-skill-level {
+            color: #2563eb;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .cv-experience-list {
+            margin-left: 20px;
+            font-size: 13px;
+            color: #555;
+        }
+
+        .cv-experience-list li {
+            margin-bottom: 5px;
+        }
+
+        @media print {
+            body {
+                margin: 0;
+                padding: 0;
+            }
+            
+            .cv-container {
+                margin: 0;
+                padding: 20px 30px;
+            }
+
+            .cv-section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <!-- Header with Photo -->
+        <div class="cv-header">
+            <img src="pic/sarge.jpg" alt="Edmark Abregana" class="cv-photo">
+            <div class="cv-header-info">
+                <h1 class="cv-name">Edmark Abregana</h1>
+                <p class="cv-title">Diploma Information Technology Student</p>
+                <div class="cv-contact">
+                    <div class="cv-contact-item">
+                        <strong>Email:</strong> abreganaedmark@gmail.com
+                    </div>
+                    <div class="cv-contact-item">
+                        <strong>Location:</strong> Mabunga, Bansalan, Davao del Sur
+                    </div>
+                    <div class="cv-contact-item">
+                        <strong>Age:</strong> 22 years old
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Section -->
+        <div class="cv-section">
+            <h2 class="cv-section-title">About Me</h2>
+            <p class="cv-about">
+                An enthusiastic ICT student with a strong interest in web development and design. 
+                Dedicated to learning and improving technical skills in front-end and back-end development. 
+                Passionate about creating functional and visually appealing web applications with a focus 
+                on user experience and modern design principles.
+            </p>
+        </div>
+
+        <!-- Education Section -->
+        <div class="cv-section">
+            <h2 class="cv-section-title">Education</h2>
+            
+            <div class="cv-education-item">
+                <h3 class="cv-item-title">Diploma Information Technology</h3>
+                <p class="cv-item-subtitle">Davao del Sur State College</p>
+                <p class="cv-item-details"><strong>Program:</strong> Information Technology</p>
+                <p class="cv-item-details"><strong>Year:</strong> 2024 – Present</p>
+            </div>
+
+            <div class="cv-education-item">
+                <h3 class="cv-item-title">Senior High School</h3>
+                <p class="cv-item-subtitle">Mabuhay National High School</p>
+                <p class="cv-item-details"><strong>Strand:</strong> Information and Communications Technology (ICT)</p>
+                <p class="cv-item-details"><strong>Year:</strong> 2024 – Present</p>
+            </div>
+        </div>
+
+        <!-- Skills Section -->
+        <div class="cv-section">
+            <h2 class="cv-section-title">Skills</h2>
+            <div class="cv-skills-grid">
+                <div class="cv-skill-item">
+                    <span class="cv-skill-name">HTML5</span>
+                    <span class="cv-skill-level">90%</span>
+                </div>
+                <div class="cv-skill-item">
+                    <span class="cv-skill-name">CSS3</span>
+                    <span class="cv-skill-level">85%</span>
+                </div>
+                <div class="cv-skill-item">
+                    <span class="cv-skill-name">JavaScript</span>
+                    <span class="cv-skill-level">70%</span>
+                </div>
+                <div class="cv-skill-item">
+                    <span class="cv-skill-name">PHP</span>
+                    <span class="cv-skill-level">75%</span>
+                </div>
+                <div class="cv-skill-item">
+                    <span class="cv-skill-name">MySQL</span>
+                    <span class="cv-skill-level">72%</span>
+                </div>
+                <div class="cv-skill-item">
+                    <span class="cv-skill-name">Graphic Design</span>
+                    <span class="cv-skill-level">80%</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Experience Section -->
+        <div class="cv-section">
+            <h2 class="cv-section-title">Experience</h2>
+            
+            <div class="cv-experience-item">
+                <h3 class="cv-item-title">ICT Student Projects</h3>
+                <p class="cv-item-details"><strong>Duration:</strong> 2023 – Present</p>
+                <ul class="cv-experience-list">
+                    <li>Created school projects involving HTML, CSS, and JavaScript</li>
+                    <li>Designed basic websites and database systems</li>
+                    <li>Developed interactive web applications with modern frameworks</li>
+                    <li>Collaborated with classmates on group programming projects</li>
+                </ul>
+            </div>
+
+            <div class="cv-experience-item">
+                <h3 class="cv-item-title">Personal Learning Experience</h3>
+                <p class="cv-item-details"><strong>Duration:</strong> Ongoing</p>
+                <ul class="cv-experience-list">
+                    <li>Self-taught coding through online resources and practice</li>
+                    <li>Experimenting with different layouts and design patterns</li>
+                    <li>Building small applications and web projects for portfolio</li>
+                    <li>Continuously learning new technologies and best practices</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Auto-print to PDF when page loads
+        window.onload = function() {
+            // Small delay to ensure page is fully loaded
+            setTimeout(function() {
+                window.print();
+            }, 500);
+        }
+    </script>
+</body>
+</html>

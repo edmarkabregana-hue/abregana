@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity 3 - Edmark Abregana</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+        }
+
+        .back-btn {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: white;
+            color: #667eea;
+            padding: 12px 24px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        .back-btn:hover {
+            background: #667eea;
+            color: white;
+            transform: translateX(-5px) scale(1.05);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        .card {
+            width: 380px;
+            text-align: center;
+            background: #fff;
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+        }
+
+        .card:hover {
+            transform: translateY(-15px) scale(1.03);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+        }
+
+        .card img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid #667eea;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .card:hover img {
+            transform: scale(1.15) rotate(5deg);
+            border-color: #764ba2;
+        }
+
+        .card h2 {
+            margin-top: 25px;
+            color: #2c3e50;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .card p {
+            margin-top: 20px;
+            color: #555;
+            line-height: 1.8;
+            font-size: 16px;
+            opacity: 0;
+            max-height: 0;
+            overflow: hidden;
+            transition: opacity 0.5s ease, max-height 0.5s ease, margin-top 0.5s ease;
+        }
+
+        .card:hover p {
+            opacity: 1;
+            max-height: 300px;
+            margin-top: 25px;
+        }
+
+        .card::before {
+            content: "Hover to see more";
+            display: block;
+            margin-top: 20px;
+            color: #999;
+            font-size: 14px;
+            font-style: italic;
+            transition: opacity 0.3s ease;
+            font-weight: 500;
+        }
+
+        .card:hover::before {
+            opacity: 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            body {
+                padding: 15px;
+            }
+
+            .card {
+                width: 280px;
+                padding: 25px;
+            }
+
+            .card img {
+                width: 130px;
+                height: 130px;
+            }
+
+            .card h2 {
+                font-size: 22px;
+            }
+
+            .card p {
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+
+            .card {
+                width: 100%;
+                max-width: 300px;
+                padding: 20px;
+            }
+
+            .card img {
+                width: 110px;
+                height: 110px;
+                border: 3px solid #667eea;
+            }
+
+            .card h2 {
+                font-size: 20px;
+                margin-top: 15px;
+            }
+
+            .card p {
+                font-size: 14px;
+                line-height: 1.5;
+            }
+
+            .card::before {
+                font-size: 12px;
+                margin-top: 12px;
+            }
+        }
+
+        /* Touch devices - show text always on small screens */
+        @media (max-width: 480px) {
+            .card p {
+                opacity: 1;
+                max-height: 200px;
+                margin-top: 15px;
+            }
+
+            .card::before {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="../../index.html" class="back-btn">
+        ← Back to Portfolio
+    </a>
+    
+    <div class="card">
+        <img src="../../pic/sarge.jpg" alt="Edmark Abregana">
+        <h2>Edmark Abregana</h2>
+        <p>An enthusiastic ICT student from Mabuhay National High School with a strong interest in web development and design. Passionate about creating modern and responsive web applications.</p>
+    </div>
+</body>
+</html>

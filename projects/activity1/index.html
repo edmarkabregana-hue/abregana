@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity 1 - Edmark Abregana</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            text-align: center;
+            min-height: 100vh;
+        }
+
+        .back-btn {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: white;
+            color: #4CAF50;
+            padding: 12px 24px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        .back-btn:hover {
+            background: #4CAF50;
+            color: white;
+            transform: translateX(-5px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        header {
+            background: linear-gradient(135deg, #4CAF50, #45a049);
+            color: white;
+            padding: 40px 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            position: relative;
+        }
+
+        header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, white, transparent);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+
+        img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            margin-top: 20px;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+
+        img:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .container {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .container > p {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 30px auto;
+            max-width: 800px;
+            line-height: 1.8;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: white;
+            margin: 40px 0 20px 0;
+            font-size: 1.8rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .skills {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        .skill-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px 30px;
+            border-radius: 15px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        blockquote {
+            font-style: italic;
+            margin: 30px auto;
+            max-width: 700px;
+            padding: 30px;
+            background: white;
+            border-left: 6px solid #4CAF50;
+            border-radius: 10px;
+            font-size: 1.2rem;
+            color: #555;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        blockquote::before {
+            content: '"';
+            font-size: 4rem;
+            color: #4CAF50;
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            opacity: 0.3;
+        }
+
+        .contacts {
+            margin-top: 40px;
+        }
+
+        .contacts a {
+            display: inline-block;
+            margin: 10px;
+            padding: 15px 30px;
+            text-decoration: none;
+            color: white;
+            background: linear-gradient(135deg, #4CAF50, #45a049);
+            border-radius: 30px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .contacts a:hover {
+            background: linear-gradient(135deg, #45a049, #4CAF50);
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            header p {
+                font-size: 1rem;
+            }
+            .container {
+                padding: 30px 15px;
+            }
+            img {
+                width: 150px;
+                height: 150px;
+            }
+            .skills {
+                gap: 15px;
+            }
+            .skill-card {
+                padding: 15px 20px;
+                font-size: 1rem;
+            }
+            blockquote {
+                font-size: 1.1rem;
+                padding: 25px;
+            }
+            h2 {
+                font-size: 1.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .back-btn {
+                padding: 10px 18px;
+                font-size: 14px;
+            }
+            header h1 {
+                font-size: 1.6rem;
+            }
+            header p {
+                font-size: 0.9rem;
+                padding: 0 10px;
+            }
+            .container {
+                padding: 20px 10px;
+            }
+            img {
+                width: 120px;
+                height: 120px;
+                border: 4px solid white;
+            }
+            .skills {
+                gap: 10px;
+            }
+            .skill-card {
+                padding: 12px 18px;
+                font-size: 0.9rem;
+            }
+            blockquote {
+                font-size: 1rem;
+                padding: 20px;
+                margin: 20px 10px;
+            }
+            h2 {
+                font-size: 1.3rem;
+            }
+            .container > p {
+                font-size: 0.95rem;
+                padding: 15px;
+            }
+            .contacts a {
+                display: block;
+                margin: 10px auto;
+                max-width: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="../../index.html" class="back-btn">
+        ← Back to Portfolio
+    </a>
+
+    <header>
+        <h1>Edmark Abregana</h1>
+        <p>ICT Student & Future Web Developer</p>
+    </header>
+
+    <div class="container">
+        <img src="../../pic/sarge.jpg" alt="Edmark Abregana">
+
+        <p>An enthusiastic ICT student from Mabuhay National High School with a strong interest in web development and design. Dedicated to learning and improving technical skills in front-end and back-end development.</p>
+
+        <h2>Goal After Graduation</h2>
+        <p>I'm passionate about technology, web design, and coding. I aim to build creative digital solutions that make an impact and help me achieve success in the tech industry.</p>
+
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="skill-card">HTML5</div>
+            <div class="skill-card">CSS3</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">PHP</div>
+            <div class="skill-card">MySQL</div>
+            <div class="skill-card">Graphic Design</div>
+        </div>
+
+        <h2>Favorite Quote</h2>
+        <blockquote>
+            "The only way to do great work is to love what you do." - Steve Jobs
+        </blockquote>
+
+        <h2>Contact Me</h2>
+        <div class="contacts">
+            <a href="https://facebook.com" target="_blank">Facebook</a>
+            <a href="mailto:abreganaedmark@gmail.com">Email</a>
+        </div>
+    </div>
+</body>
+</html>

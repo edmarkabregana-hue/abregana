@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Activity 5 - Edmark Abregana - Dark Mode Toggle</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    background-color: rgb(27, 234, 241);
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  .back-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: white;
+    color: rgb(27, 234, 241);
+    padding: 12px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    z-index: 1000;
+  }
+
+  .back-btn:hover {
+    background: rgb(27, 234, 241);
+    color: white;
+    transform: translateX(-5px) scale(1.05);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+  }
+
+  .dark-mode .back-btn {
+    background: #333;
+    color: yellowgreen;
+  }
+
+  .dark-mode .back-btn:hover {
+    background: yellowgreen;
+    color: #333;
+  }
+
+  h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+
+  p {
+    font-size: 20px;
+    margin-bottom: 25px;
+    font-weight: 500;
+  }
+
+  .image-container {
+    margin: 30px 0;
+  }
+
+  .image-container img {
+    max-width: 350px;
+    height: 350px;
+    border: 6px solid #333;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    transition: all 0.3s ease;
+  }
+
+  .image-container img:hover {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+  }
+
+  .dark-mode {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+  }
+
+  .dark-mode h1 {
+    text-shadow: 2px 2px 4px rgba(255,255,255,0.1);
+    color: yellowgreen;
+  }
+
+  .dark-mode p {
+    color: #e0e0e0;
+  }
+
+  .dark-mode .image-container img {
+    border-color: yellowgreen;
+  }
+
+  button {
+    margin-top: 30px;
+    padding: 18px 40px;
+    font-size: 19px;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 35px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+  }
+
+  button:hover {
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+  }
+
+  button:active {
+    transform: translateY(-2px) scale(1.02);
+  }
+
+  .dark-mode button {
+    background: linear-gradient(135deg, #9acd32 0%, #7eb928 100%);
+  }
+
+  .dark-mode button:hover {
+    background: linear-gradient(135deg, #7eb928 0%, #9acd32 100%);
+  }
+
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    h1 {
+      font-size: 28px;
+    }
+    p {
+      font-size: 16px;
+    }
+    .image-container img {
+      max-width: 250px;
+      height: 250px;
+    }
+    button {
+      font-size: 16px;
+      padding: 12px 25px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .back-btn {
+      padding: 8px 15px;
+      font-size: 14px;
+    }
+    h1 {
+      font-size: 24px;
+    }
+    p {
+      font-size: 14px;
+      padding: 0 10px;
+    }
+    .image-container img {
+      max-width: 200px;
+      height: 200px;
+      border: 3px solid #333;
+    }
+    button {
+      font-size: 14px;
+      padding: 10px 20px;
+    }
+  }
+</style>
+</head>
+<body>
+<a href="../../index.html" class="back-btn">
+  ← Back to Portfolio
+</a>
+
+<h1>Edmark Abregana</h1>
+<p>Light and Dark Mode Toggle Example</p>
+<div class="image-container">
+  <img src="../../pic/sarge.jpg" alt="Edmark Abregana">
+</div>
+
+<button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+
+<script>
+  function toggleDarkMode() {
+    document.body.classList.toggle("dark-mode");
+    const button = document.querySelector('button');
+    if (document.body.classList.contains('dark-mode')) {
+      button.textContent = 'Toggle Light Mode';
+    } else {
+      button.textContent = 'Toggle Dark Mode';
+    }
+  }
+</script>
+</body>
+</html>

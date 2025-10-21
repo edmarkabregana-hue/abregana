@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Activity 2 - Edmark Abregana</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    .back-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: white;
+      color: #667eea;
+      padding: 12px 24px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+      z-index: 1000;
+    }
+
+    .back-btn:hover {
+      background: #667eea;
+      color: white;
+      transform: translateX(-5px) scale(1.05);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    }
+
+    .main-wrapper {
+      display: flex;
+      flex: 1;
+    }
+
+    aside {
+      width: 30%;
+      background: linear-gradient(180deg, #2c3e50 0%, #34495e 100%);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      box-shadow: 4px 0 15px rgba(0,0,0,0.3);
+      position: relative;
+    }
+
+    aside::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: linear-gradient(180deg, transparent, white, transparent);
+    }
+
+    aside img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 6px solid white;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+      margin-bottom: 25px;
+      transition: transform 0.3s ease;
+    }
+
+    aside img:hover {
+      transform: scale(1.1) rotate(5deg);
+    }
+
+    aside h1 {
+      font-size: 26px;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    aside p {
+      font-size: 16px;
+      opacity: 0.9;
+    }
+
+    main {
+      flex: 1;
+      padding: 40px;
+      background: white;
+    }
+
+    section {
+      background: #ffffff;
+      padding: 25px;
+      margin-bottom: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+
+    h2 {
+      color: #2c3e50;
+      margin-bottom: 20px;
+      font-size: 24px;
+      border-bottom: 3px solid #667eea;
+      padding-bottom: 12px;
+      position: relative;
+    }
+
+    h2::after {
+      content: '';
+      position: absolute;
+      bottom: -3px;
+      left: 0;
+      width: 60px;
+      height: 3px;
+      background: #764ba2;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+    
+    th {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      font-weight: bold;
+    }
+
+    tr:nth-child(even) {
+      background: #f9f9f9;
+    }
+
+    tr:hover {
+      background: #f0f0f0;
+    }
+
+    blockquote {
+      font-style: italic;
+      color: #555;
+      padding: 15px;
+      background: white;
+      border-left: 5px solid #667eea;
+      border-radius: 5px;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center; 
+      padding: 20px;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.2);
+    }
+
+    footer a {
+      color: #667eea;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    footer a:hover {
+      color: #764ba2;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 968px) {
+      .main-wrapper {
+        flex-direction: column;
+      }
+      
+      aside {
+        width: 100%;
+        padding: 20px;
+      }
+
+      aside img {
+        width: 120px;
+        height: 120px;
+      }
+
+      aside h1 {
+        font-size: 22px;
+      }
+
+      main {
+        padding: 30px 20px;
+      }
+
+      h2 {
+        font-size: 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      aside {
+        padding: 15px;
+      }
+
+      aside img {
+        width: 100px;
+        height: 100px;
+        border: 3px solid white;
+      }
+
+      aside h1 {
+        font-size: 20px;
+      }
+
+      aside p {
+        font-size: 14px;
+      }
+
+      main {
+        padding: 20px 15px;
+      }
+
+      section {
+        padding: 15px;
+        margin-bottom: 15px;
+      }
+
+      h2 {
+        font-size: 18px;
+        padding-bottom: 8px;
+      }
+
+      p {
+        font-size: 14px;
+      }
+
+      th, td {
+        padding: 8px;
+        font-size: 14px;
+      }
+
+      blockquote {
+        font-size: 14px;
+        padding: 12px;
+      }
+
+      footer {
+        padding: 15px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="../../index.html" class="back-btn">
+    ← Back to Portfolio
+  </a>
+
+  <div class="main-wrapper">
+    <aside>
+      <img src="../../pic/sarge.jpg" alt="Edmark Abregana">
+      
+      <h1>Edmark Abregana</h1>
+      <p>ICT Student & Future Web Developer</p>
+    </aside>
+
+    <main>
+    <section>
+      <h2>About Me</h2>
+      <p>An enthusiastic ICT student from Mabuhay National High School with a strong interest in web development and design. Dedicated to learning and improving technical skills in front-end and back-end development.</p>
+    </section>
+
+    <section>
+      <h2>My Skills</h2>
+      <table>
+        <tr>
+          <th>Skill</th>
+          <th>Level</th>
+        </tr>
+        <tr>
+          <td>HTML</td>
+          <td>Good</td>
+        </tr>
+        <tr>
+          <td>CSS</td>
+          <td>Good</td>
+        </tr>
+        <tr>
+          <td>JavaScript</td>
+          <td>Average</td>
+        </tr>
+        <tr>
+          <td>PHP</td>
+          <td>Average</td>
+        </tr>
+        <tr>
+          <td>MySQL</td>
+          <td>Average</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>My Goal</h2>
+      <p>I'm passionate about technology, web design, and coding. I aim to build creative digital solutions that make an impact and help me achieve success in the tech industry.</p>
+    </section>
+
+    <section>
+      <h2>Favorite Quote</h2>
+      <blockquote>
+        "The only way to do great work is to love what you do." - Steve Jobs
+      </blockquote>
+    </section>
+    </main>
+  </div>
+
+  <footer>
+    <p>Contact: <a href="mailto:abreganaedmark@gmail.com">Email Me</a></p>
+  </footer>
+
+</body>
+</html>
